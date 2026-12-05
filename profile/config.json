@@ -12,6 +12,9 @@
   "college": "Founded by Manojay R Mothe",
   "learning": "Technology partner for AI, Green Energy & Cloud",
   "status": "solaraith.in",
+  "prompt_path": "~/solaraith",
+  "prompt_cmd": "cat company.md",
+  "chat_status": "online · say hi at support@solaraith.in",
   "orbit": [
     "python",
     "typescript",

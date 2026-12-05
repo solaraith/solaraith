@@ -732,7 +732,8 @@ def card_header(cfg, d):
     x0 = 470
     c.css.append(".up{animation:up .8s cubic-bezier(.2,.8,.2,1) both}"
                  + kf("up", [(0, "transform:translateY(14px);opacity:0"), (100, "transform:none;opacity:1")]))
-    c.add(f'<g class="up">' + spans(c, x0, 74, [("~/github", SAGE), (" $ ", MUTED), ("whoami", TEXT)], "m", 17)
+    c.add(f'<g class="up">' + spans(c, x0, 74, [(cfg.get("prompt_path", "~/github"), SAGE), (" $ ", MUTED),
+                             (cfg.get("prompt_cmd", "whoami"), TEXT)], "m", 17)
           + "</g>")
     nsize = fit_size(d["name"], "b8", 70, W - x0 - 40)
     c.add(f'<g class="up" style="animation-delay:.12s">' + c.text(x0 - 3, 150, d["name"], "b8", nsize, TEXT) + "</g>")
@@ -820,7 +821,7 @@ def card_about(cfg, d):
           'preserveAspectRatio="xMidYMid slice"/>',
           f'<circle cx="82" cy="68" r="8" fill="{PANEL}"/><circle cx="82" cy="68" r="5.5" fill="{SAGE}"/>',
           c.text(104, 46, d["name"], "b7", 20, TEXT),
-          c.text(104, 70, "online · usually replies in a commit", "m", 13, MUTED),
+          c.text(104, 70, cfg.get("chat_status", "online · usually replies in a commit"), "m", 13, MUTED),
           c.text(W - 40, 46, "02 / about", "m", 13, MUTED, "end", 1))
     for k in range(3):
         c.add(f'<circle cx="{W - 48 - k * 14}" cy="66" r="3" fill="#3A3D44"/>')
