@@ -29,11 +29,25 @@ jobs:
       - name: Install dependencies
         run: pip install fonttools pillow
 
+      - name: Test company stats
+        run: |
+          pip install pytest
+          cd profile && python -m pytest -q -p no:cacheprovider test_repo_activity.py
+
       - name: Render cards
         env:
+          # Read-only fine-grained token (Contents + Metadata on all repos) so the
+          # stats cover private company repos. Without it the cards would only see
+          # public repos, so the committed cards are kept as they are.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
-        run: python profile/render.py
+        run: |
+          if [ -z "$PROFILE_TOKEN" ]; then
+            echo "::warning::PROFILE_TOKEN secret is not set; keeping the committed cards."
+            exit 0
+          fi
+          python profile/render.py
 
       - name: Commit cards if changed
         run: |

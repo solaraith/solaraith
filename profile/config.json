@@ -1,6 +1,8 @@
 {
   "_readme": "Everything personal lives here. Replace every value marked EDIT ME, commit, and the Action re-renders the cards. The GitHub username is read from the repository owner in CI; set it here for local runs.",
   "username": "solaraith",
+  "stats_source": "repos",
+  "utc_offset": "+05:30",
   "name": "SolarAiTh Solutions",
   "roles": [
     "AI Agents & Automation",

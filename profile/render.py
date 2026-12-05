@@ -27,12 +27,14 @@ from fontTools import subset as ftsubset
 from fontTools.ttLib import TTFont
 from PIL import Image, ImageDraw, ImageFilter
 
+from repo_activity import company_stats
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CARDS = os.path.join(HERE, "cards")
 FONT_DIR = os.path.join(HERE, "fonts")
 STATIC = os.environ.get("STATIC", "") == "1"
-TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+TOKEN = os.environ.get("PROFILE_TOKEN") or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
 TODAY = dt.date.today()
 
 # ----------------------------------------------------------------------------
@@ -547,6 +549,12 @@ def load_data(cfg):
             data = fetch_github(login)
         except Exception as e:  # noqa: BLE001
             print(f"  GraphQL failed, using sample data: {e}")
+        if data and cfg.get("stats_source") == "repos":
+            try:
+                data = {**data, **company_stats(gql, login, TODAY, cfg.get("utc_offset", ""))}
+                print(f"  company stats: {data['repos']} repos, {data['commits']} commits")
+            except Exception as e:  # noqa: BLE001
+                print(f"  company stats failed, keeping account stats: {e}")
     else:
         print("  no GITHUB_TOKEN: using sample data")
     data = data or sample_github(login)
@@ -781,7 +789,7 @@ def card_header(cfg, d):
               + c.text(x0 + 30, y, s, "b5", 18, TEXT) + "</g>")
 
     stats = [("FOLLOWERS", d["followers"], TANG), ("STARS EARNED", d["stars"], BUTTER),
-             ("PUBLIC REPOS", d["repos"], SAGE), ("CONTRIB · 1Y", d["last_year_total"], BLUSH)]
+             ("REPOS" if cfg.get("stats_source") == "repos" else "PUBLIC REPOS", d["repos"], SAGE), ("CONTRIB · 1Y", d["last_year_total"], BLUSH)]
     bw = (W - 40 - x0 - 3 * 12) / 4
     for k, (lab, val, col) in enumerate(stats):
         bx = x0 + k * (bw + 12)
