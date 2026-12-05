@@ -1,0 +1,228 @@
+{
+  "_readme": "Everything personal lives here. Replace every value marked EDIT ME, commit, and the Action re-renders the cards. The GitHub username is read from the repository owner in CI; set it here for local runs.",
+  "username": "solaraith",
+  "name": "Manojay R Mothe",
+  "roles": [
+    "Full-Stack Developer",
+    "AI Engineer",
+    "Open-Source Contributor"
+  ],
+  "location": "Hyderabad, IN",
+  "learning": "Currently learning Distributed Systems & Rust",
+  "status": "open to internships",
+  "orbit": [
+    "python",
+    "cplusplus",
+    "openjdk",
+    "javascript",
+    "react",
+    "nodedotjs",
+    "docker",
+    "git"
+  ],
+  "stack": [
+    {
+      "title": "LANGUAGES",
+      "items": [
+        "python",
+        "cplusplus",
+        "c",
+        "openjdk",
+        "javascript",
+        "typescript",
+        "go",
+        "rust",
+        "gnubash",
+        "html5",
+        "css3",
+        "mysql"
+      ]
+    },
+    {
+      "title": "FRAMEWORKS & LIBRARIES",
+      "items": [
+        "react",
+        "nextdotjs",
+        "nodedotjs",
+        "express",
+        "tailwindcss",
+        "springboot",
+        "django",
+        "fastapi",
+        "flask",
+        "tensorflow",
+        "pytorch",
+        "pandas"
+      ]
+    },
+    {
+      "title": "TOOLS & CLOUD",
+      "items": [
+        "git",
+        "github",
+        "githubactions",
+        "docker",
+        "kubernetes",
+        "amazonaws",
+        "googlecloud",
+        "firebase",
+        "mongodb",
+        "postgresql",
+        "redis",
+        "linux"
+      ]
+    }
+  ],
+  "about": [
+    [
+      "hey! who are you?",
+      "I'm Manojay R Mothe, a CS undergrad who loves turning ideas into fast, reliable software."
+    ],
+    [
+      "what do you work on?",
+      "Full-stack web apps, backend services and the occasional ML experiment."
+    ],
+    [
+      "how do you spend free time?",
+      "Grinding contests on LeetCode and CodeChef, and shipping side projects."
+    ],
+    [
+      "what's next?",
+      "Going deep on distributed systems. Always happy to collaborate, so say hi!"
+    ]
+  ],
+  "coding": [
+    {
+      "platform": "LeetCode",
+      "icon": "leetcode",
+      "handle": "your-handle",
+      "value": "500+",
+      "label": "problems solved",
+      "detail": "Contest rating 1800",
+      "progress": 0.62,
+      "progress_label": "Knight 62%",
+      "url": "https://leetcode.com/u/your-handle/"
+    },
+    {
+      "platform": "CodeChef",
+      "icon": "codechef",
+      "handle": "your-handle",
+      "value": "3★",
+      "label": "max rating 1700",
+      "detail": "250+ problems solved",
+      "progress": 0.5,
+      "progress_label": "to 4★ 50%",
+      "url": "https://www.codechef.com/users/your-handle"
+    },
+    {
+      "platform": "GeeksforGeeks",
+      "icon": "geeksforgeeks",
+      "handle": "your-handle",
+      "value": "300+",
+      "label": "problems solved",
+      "detail": "Coding score 900",
+      "progress": 0.7,
+      "progress_label": "Institute rank top 10",
+      "url": "https://www.geeksforgeeks.org/user/your-handle/"
+    },
+    {
+      "platform": "HackerRank",
+      "icon": "hackerrank",
+      "handle": "your-handle",
+      "value": "5★",
+      "label": "Problem Solving",
+      "detail": "6 certificates",
+      "progress": 1.0,
+      "progress_label": "Gold badge",
+      "url": "https://www.hackerrank.com/profile/your-handle"
+    }
+  ],
+  "projects": [
+    {
+      "name": "project-one",
+      "description": "One-line description of your first project and the problem it solves for its users.",
+      "language": "TypeScript",
+      "tech": [
+        "react",
+        "nodedotjs",
+        "mongodb",
+        "docker"
+      ],
+      "url": "https://github.com/solaraith/project-one"
+    },
+    {
+      "name": "project-two",
+      "description": "One-line description of your second project, what makes it fast or useful.",
+      "language": "Python",
+      "tech": [
+        "python",
+        "fastapi",
+        "postgresql",
+        "redis"
+      ],
+      "url": "https://github.com/solaraith/project-two"
+    },
+    {
+      "name": "project-three",
+      "description": "One-line description of your third project, ideally with a number that shows impact.",
+      "language": "Java",
+      "tech": [
+        "openjdk",
+        "springboot",
+        "mysql",
+        "kubernetes"
+      ],
+      "url": "https://github.com/solaraith/project-three"
+    },
+    {
+      "name": "project-four",
+      "description": "One-line description of your fourth project, a fun experiment or ML model.",
+      "language": "C++",
+      "tech": [
+        "cplusplus",
+        "python",
+        "pytorch",
+        "linux"
+      ],
+      "url": "https://github.com/solaraith/project-four"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/solaraith"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:you@example.com"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/your-handle/"
+    },
+    {
+      "label": "LeetCode",
+      "icon": "leetcode",
+      "url": "https://leetcode.com/u/your-handle/"
+    },
+    {
+      "label": "CodeChef",
+      "icon": "codechef",
+      "url": "https://www.codechef.com/users/your-handle"
+    },
+    {
+      "label": "GFG",
+      "icon": "geeksforgeeks",
+      "url": "https://www.geeksforgeeks.org/user/your-handle/"
+    },
+    {
+      "label": "HackerRank",
+      "icon": "hackerrank",
+      "url": "https://www.hackerrank.com/profile/your-handle"
+    }
+  ],
+  "footer": "Thanks for stopping by — let's build something that scales."
+}
