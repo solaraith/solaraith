@@ -1666,11 +1666,12 @@ def card_button(i, ln):
     label = ln["label"]
     size = 18
     lw = tw(label, "b7", size)
-    total = 24 + 10 + lw
+    gap = 24 + 10 if ln["icon"] in ICONS else 0
+    total = gap + lw
     x = (w - total) / 2
     col = on_dark(brand(ln["icon"]))
     c.add(icon_path(ln["icon"], x, 18, 24, col),
-          c.text(x + 34, 36.5, label, "b7", size, TEXT),
+          c.text(x + gap, 36.5, label, "b7", size, TEXT),
           f'<g class="gl" style="animation-delay:{f1(i * .3)}s"><rect x="40" y="51" width="120" height="3" rx="1.5" fill="url(#ul)" filter="url(#glow)"/>'
           '<rect x="40" y="51" width="120" height="3" rx="1.5" fill="url(#ul)"/></g>')
     return c

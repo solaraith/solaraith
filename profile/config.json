@@ -1,17 +1,17 @@
 {
   "_readme": "Everything personal lives here. Replace every value marked EDIT ME, commit, and the Action re-renders the cards. The GitHub username is read from the repository owner in CI; set it here for local runs.",
   "username": "solaraith",
-  "name": "Manojay R Mothe",
+  "name": "SolarAiTh Solutions",
   "roles": [
-    "Full-Stack Developer",
-    "AI Engineer",
-    "Flutter Developer",
-    "Open-Source Contributor"
+    "AI Agents & Automation",
+    "Green Energy + AI",
+    "Cloud & Data Solutions",
+    "Business & App Development"
   ],
-  "location": "Hyderabad, IN",
-  "college": "Building at SolarAiTh Solutions Pvt Ltd.",
-  "learning": "Currently building AI agents & cross-platform Flutter apps",
-  "status": "building @ SolarAiTh",
+  "location": "Hyderabad, India",
+  "college": "Founded by Manojay R Mothe",
+  "learning": "Technology partner for AI, Green Energy & Cloud",
+  "status": "solaraith.in",
   "orbit": [
     "python",
     "typescript",
@@ -70,20 +70,20 @@
   ],
   "about": [
     [
-      "hey! who are you?",
-      "I'm Manojay R Mothe, a full-stack and AI engineer building products at SolarAiTh Solutions in Hyderabad."
+      "who are you?",
+      "SolarAiTh Solutions Pvt Ltd., a Hyderabad tech company bridging traditional business and modern technology."
     ],
     [
-      "what do you work on?",
-      "Flutter + Supabase apps, agentic AI tools for Indian equities, and self-hosted backend services."
+      "what do you do?",
+      "AI agents and automation, Solar + AI energy systems, cloud and data platforms, and mobile and web apps."
     ],
     [
-      "what are you proud of?",
-      "AutoTrader: a research agent that runs quant models and an AI investment committee, with a human sign-off gate."
+      "what have you built?",
+      "AutoTrader, FirmQuill, Housabl and Drishtinode: AI, legal, household and infrastructure products."
     ],
     [
-      "what's next?",
-      "Shipping FirmQuill and Housabl, and taking AI agents into real workflows. Always happy to collaborate, so say hi!"
+      "how can we work together?",
+      "Managed projects, consulting and dedicated teams. Write to support@solaraith.in and say hi!"
     ]
   ],
   "coding": [],
@@ -146,7 +146,17 @@
       "label": "GitHub",
       "icon": "github",
       "url": "https://github.com/solaraith"
+    },
+    {
+      "label": "Website",
+      "icon": "",
+      "url": "https://solaraith.in"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:support@solaraith.in"
     }
   ],
-  "footer": "Thanks for stopping by — let's build something that scales."
+  "footer": "Thanks for stopping by — let's build something sustainable together."
 }
