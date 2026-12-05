@@ -5,186 +5,140 @@
   "roles": [
     "Full-Stack Developer",
     "AI Engineer",
+    "Flutter Developer",
     "Open-Source Contributor"
   ],
   "location": "Hyderabad, IN",
-  "learning": "Currently learning Distributed Systems & Rust",
-  "status": "open to internships",
+  "college": "Building at SolarAiTh Solutions Pvt Ltd.",
+  "learning": "Currently building AI agents & cross-platform Flutter apps",
+  "status": "building @ SolarAiTh",
   "orbit": [
     "python",
-    "cplusplus",
-    "openjdk",
-    "javascript",
+    "typescript",
+    "flutter",
+    "dart",
     "react",
-    "nodedotjs",
+    "supabase",
     "docker",
-    "git"
+    "anthropic"
   ],
   "stack": [
     {
       "title": "LANGUAGES",
       "items": [
         "python",
-        "cplusplus",
-        "c",
-        "openjdk",
-        "javascript",
         "typescript",
+        "javascript",
+        "dart",
         "go",
-        "rust",
+        "kotlin",
+        "swift",
+        "openjdk",
         "gnubash",
         "html5",
-        "css3",
-        "mysql"
+        "css3"
       ]
     },
     {
-      "title": "FRAMEWORKS & LIBRARIES",
+      "title": "FRAMEWORKS & AI",
       "items": [
+        "flutter",
         "react",
         "nextdotjs",
         "nodedotjs",
-        "express",
-        "tailwindcss",
-        "springboot",
-        "django",
         "fastapi",
-        "flask",
-        "tensorflow",
-        "pytorch",
-        "pandas"
+        "pandas",
+        "numpy",
+        "anthropic"
       ]
     },
     {
-      "title": "TOOLS & CLOUD",
+      "title": "CLOUD & DEVOPS",
       "items": [
-        "git",
-        "github",
-        "githubactions",
-        "docker",
-        "kubernetes",
-        "amazonaws",
-        "googlecloud",
-        "firebase",
-        "mongodb",
+        "supabase",
         "postgresql",
-        "redis",
-        "linux"
+        "firebase",
+        "docker",
+        "nginx",
+        "githubactions",
+        "vercel",
+        "linux",
+        "git",
+        "github"
       ]
     }
   ],
   "about": [
     [
       "hey! who are you?",
-      "I'm Manojay R Mothe, a CS undergrad who loves turning ideas into fast, reliable software."
+      "I'm Manojay R Mothe, a full-stack and AI engineer building products at SolarAiTh Solutions in Hyderabad."
     ],
     [
       "what do you work on?",
-      "Full-stack web apps, backend services and the occasional ML experiment."
+      "Flutter + Supabase apps, agentic AI tools for Indian equities, and self-hosted backend services."
     ],
     [
-      "how do you spend free time?",
-      "Grinding contests on LeetCode and CodeChef, and shipping side projects."
+      "what are you proud of?",
+      "AutoTrader: a research agent that runs quant models and an AI investment committee, with a human sign-off gate."
     ],
     [
       "what's next?",
-      "Going deep on distributed systems. Always happy to collaborate, so say hi!"
+      "Shipping FirmQuill and Housabl, and taking AI agents into real workflows. Always happy to collaborate, so say hi!"
     ]
   ],
-  "coding": [
-    {
-      "platform": "LeetCode",
-      "icon": "leetcode",
-      "handle": "your-handle",
-      "value": "500+",
-      "label": "problems solved",
-      "detail": "Contest rating 1800",
-      "progress": 0.62,
-      "progress_label": "Knight 62%",
-      "url": "https://leetcode.com/u/your-handle/"
-    },
-    {
-      "platform": "CodeChef",
-      "icon": "codechef",
-      "handle": "your-handle",
-      "value": "3★",
-      "label": "max rating 1700",
-      "detail": "250+ problems solved",
-      "progress": 0.5,
-      "progress_label": "to 4★ 50%",
-      "url": "https://www.codechef.com/users/your-handle"
-    },
-    {
-      "platform": "GeeksforGeeks",
-      "icon": "geeksforgeeks",
-      "handle": "your-handle",
-      "value": "300+",
-      "label": "problems solved",
-      "detail": "Coding score 900",
-      "progress": 0.7,
-      "progress_label": "Institute rank top 10",
-      "url": "https://www.geeksforgeeks.org/user/your-handle/"
-    },
-    {
-      "platform": "HackerRank",
-      "icon": "hackerrank",
-      "handle": "your-handle",
-      "value": "5★",
-      "label": "Problem Solving",
-      "detail": "6 certificates",
-      "progress": 1.0,
-      "progress_label": "Gold badge",
-      "url": "https://www.hackerrank.com/profile/your-handle"
-    }
-  ],
+  "coding": [],
   "projects": [
     {
-      "name": "project-one",
-      "description": "One-line description of your first project and the problem it solves for its users.",
-      "language": "TypeScript",
-      "tech": [
-        "react",
-        "nodedotjs",
-        "mongodb",
-        "docker"
-      ],
-      "url": "https://github.com/solaraith/project-one"
-    },
-    {
-      "name": "project-two",
-      "description": "One-line description of your second project, what makes it fast or useful.",
+      "name": "AutoTrader",
+      "description": "NSE/BSE research agent: quant models, backtests and an AI investment committee, with human sign-off on trades.",
       "language": "Python",
       "tech": [
         "python",
-        "fastapi",
-        "postgresql",
-        "redis"
+        "typescript",
+        "anthropic",
+        "docker"
       ],
-      "url": "https://github.com/solaraith/project-two"
+      "url": "https://github.com/solaraith",
+      "visibility": "Private"
     },
     {
-      "name": "project-three",
-      "description": "One-line description of your third project, ideally with a number that shows impact.",
-      "language": "Java",
+      "name": "FirmQuill",
+      "description": "Case-file and hearing diary app for advocates, on iOS and web, with access rules tested at the database layer.",
+      "language": "Dart",
       "tech": [
-        "openjdk",
-        "springboot",
-        "mysql",
-        "kubernetes"
+        "flutter",
+        "dart",
+        "supabase",
+        "postgresql"
       ],
-      "url": "https://github.com/solaraith/project-three"
+      "url": "https://github.com/solaraith",
+      "visibility": "Private"
     },
     {
-      "name": "project-four",
-      "description": "One-line description of your fourth project, a fun experiment or ML model.",
-      "language": "C++",
+      "name": "Housabl",
+      "description": "Household app: shared bills with settlement, receipt OCR, groceries, chores and medical records, synced across members.",
+      "language": "Dart",
       "tech": [
-        "cplusplus",
-        "python",
-        "pytorch",
+        "flutter",
+        "dart",
+        "supabase",
+        "postgresql"
+      ],
+      "url": "https://github.com/solaraith",
+      "visibility": "Private"
+    },
+    {
+      "name": "Drishtinode",
+      "description": "Real-time infrastructure monitoring with a Node.js telemetry backend and a live React dashboard.",
+      "language": "JavaScript",
+      "tech": [
+        "nodedotjs",
+        "react",
+        "javascript",
         "linux"
       ],
-      "url": "https://github.com/solaraith/project-four"
+      "url": "https://github.com/solaraith",
+      "visibility": "Private"
     }
   ],
   "links": [
@@ -192,36 +146,6 @@
       "label": "GitHub",
       "icon": "github",
       "url": "https://github.com/solaraith"
-    },
-    {
-      "label": "Email",
-      "icon": "gmail",
-      "url": "mailto:you@example.com"
-    },
-    {
-      "label": "LinkedIn",
-      "icon": "linkedin",
-      "url": "https://www.linkedin.com/in/your-handle/"
-    },
-    {
-      "label": "LeetCode",
-      "icon": "leetcode",
-      "url": "https://leetcode.com/u/your-handle/"
-    },
-    {
-      "label": "CodeChef",
-      "icon": "codechef",
-      "url": "https://www.codechef.com/users/your-handle"
-    },
-    {
-      "label": "GFG",
-      "icon": "geeksforgeeks",
-      "url": "https://www.geeksforgeeks.org/user/your-handle/"
-    },
-    {
-      "label": "HackerRank",
-      "icon": "hackerrank",
-      "url": "https://www.hackerrank.com/profile/your-handle"
     }
   ],
   "footer": "Thanks for stopping by — let's build something that scales."

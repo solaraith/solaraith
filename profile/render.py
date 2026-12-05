@@ -1629,8 +1629,9 @@ def card_project(i, pr):
     nw = tw(name, "b8", 26)
     c.add(c.text(64, 52, name, "b8", 26, INK))
     chip_x = 64 + nw + 12
-    c.add(f'<rect x="{f1(chip_x)}" y="33" width="{f1(tw("Public", "m", 12) + 18)}" height="24" rx="12" fill="none" '
-          f'stroke="{INK}" stroke-opacity=".55" stroke-width="1.3"/>' + c.text(chip_x + 9, 49.5, "Public", "m", 12, INK))
+    vis = pr.get("visibility", "Public")
+    c.add(f'<rect x="{f1(chip_x)}" y="33" width="{f1(tw(vis, "m", 12) + 18)}" height="24" rx="12" fill="none" '
+          f'stroke="{INK}" stroke-opacity=".55" stroke-width="1.3"/>' + c.text(chip_x + 9, 49.5, vis, "m", 12, INK))
     c.add(f'<g transform="translate({HALF - 54} 32)" fill="none" stroke="{INK}" stroke-width="2.4" stroke-linecap="round" '
           'stroke-linejoin="round"><path d="M4 18 18 4M8 4h10v10"/></g>')
     lines = wrap(pr.get("description", ""), "b5", 17, HALF - 64)
@@ -1727,8 +1728,10 @@ def write_readme(cfg, d, projects, buttons):
     p(img("tetris", "Contribution Tetris", "100%"))
     p(img("activity", "Contribution activity", "100%"))
     p(img("trophies", "Trophy cabinet", "100%"))
-    p(img("achievements", "GitHub achievements", "100%"))
-    p(img("coding", "Competitive programming", "100%"))
+    if not d["ach_sample"]:
+        p(img("achievements", "GitHub achievements", "100%"))
+    if cfg.get("coding"):
+        p(img("coding", "Competitive programming", "100%"))
     for k in range(0, len(projects), 2):
         p(*[link(pr["url"], img(f"project_{j + 1}", pr["name"], "49%"))
             for j, pr in list(enumerate(projects))[k:k + 2]])
@@ -1749,8 +1752,15 @@ def main():
         if name.startswith(("project_", "button_")) and name.endswith(".svg"):
             os.remove(os.path.join(CARDS, name))
     cards = [card_header(cfg, d), card_about(cfg, d), card_stack(cfg, d), card_stats(cfg, d), card_langs(cfg, d),
-             card_streak(cfg, d), card_tetris(cfg, d), card_activity(cfg, d), card_trophies(cfg, d),
-             card_achievements(cfg, d), card_coding(cfg, d)]
+             card_streak(cfg, d), card_tetris(cfg, d), card_activity(cfg, d), card_trophies(cfg, d)]
+    if not d["ach_sample"]:
+        cards.append(card_achievements(cfg, d))
+    elif os.path.exists(os.path.join(CARDS, "achievements.svg")):
+        os.remove(os.path.join(CARDS, "achievements.svg"))
+    if cfg.get("coding"):
+        cards.append(card_coding(cfg, d))
+    elif os.path.exists(os.path.join(CARDS, "coding.svg")):
+        os.remove(os.path.join(CARDS, "coding.svg"))
     projects = cfg.get("projects", [])[:4]
     cards += [card_project(i, pr) for i, pr in enumerate(projects)]
     links = cfg.get("links", [])[:7]

@@ -38,31 +38,17 @@
 </p>
 
 <p align="center">
-  <img src="profile/cards/achievements.svg" width="100%" alt="GitHub achievements"/>
+  <a href="https://github.com/solaraith"><img src="profile/cards/project_1.svg" width="49%" alt="AutoTrader"/></a>
+  <a href="https://github.com/solaraith"><img src="profile/cards/project_2.svg" width="49%" alt="FirmQuill"/></a>
 </p>
 
 <p align="center">
-  <img src="profile/cards/coding.svg" width="100%" alt="Competitive programming"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/solaraith/project-one"><img src="profile/cards/project_1.svg" width="49%" alt="project-one"/></a>
-  <a href="https://github.com/solaraith/project-two"><img src="profile/cards/project_2.svg" width="49%" alt="project-two"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/solaraith/project-three"><img src="profile/cards/project_3.svg" width="49%" alt="project-three"/></a>
-  <a href="https://github.com/solaraith/project-four"><img src="profile/cards/project_4.svg" width="49%" alt="project-four"/></a>
+  <a href="https://github.com/solaraith"><img src="profile/cards/project_3.svg" width="49%" alt="Housabl"/></a>
+  <a href="https://github.com/solaraith"><img src="profile/cards/project_4.svg" width="49%" alt="Drishtinode"/></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/solaraith"><img src="profile/cards/button_github.svg" width="13.4%" alt="GitHub"/></a>
-  <a href="mailto:you@example.com"><img src="profile/cards/button_email.svg" width="13.4%" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/your-handle/"><img src="profile/cards/button_linkedin.svg" width="13.4%" alt="LinkedIn"/></a>
-  <a href="https://leetcode.com/u/your-handle/"><img src="profile/cards/button_leetcode.svg" width="13.4%" alt="LeetCode"/></a>
-  <a href="https://www.codechef.com/users/your-handle"><img src="profile/cards/button_codechef.svg" width="13.4%" alt="CodeChef"/></a>
-  <a href="https://www.geeksforgeeks.org/user/your-handle/"><img src="profile/cards/button_gfg.svg" width="13.4%" alt="GFG"/></a>
-  <a href="https://www.hackerrank.com/profile/your-handle"><img src="profile/cards/button_hackerrank.svg" width="13.4%" alt="HackerRank"/></a>
 </p>
 
 <p align="center">
